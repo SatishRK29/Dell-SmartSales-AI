@@ -1,0 +1,7 @@
+
+name,category,processor,ram_gb,storage_gb,gpu,display,price,description
+Demo Inspiron,Everyday,Intel Core i5,16,512,Integrated,15.6 FHD,65000,Everyday productivity demo
+Demo Plus,Productivity,Intel Core i7,16,512,Integrated,15.6 FHD,78000,Multitasking demo
+Demo Creator,Creator,Intel Core i7,32,1000,NVIDIA RTX 4060,16 FHD,145000,Creative workload demo
+Demo Gaming,Gaming,Intel Core i7,16,1000,NVIDIA RTX 4060,16 FHD,135000,Gaming demo
+Demo Workstation,Professional,Intel Core i9,32,1000,NVIDIA RTX 4070,16 FHD,195000,Professional workload demo
